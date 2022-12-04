@@ -1,6 +1,6 @@
 ## Table of content
 - [Project structure](#project-structure)
-- [[Workflow](https://github.com/bowber/foto-api/wiki#workflow)
+- [Workflow](https://github.com/bowber/foto-api/wiki#workflow)
 ## Project structure
 - `__test__`: all test files.
 - `.github/workflows`: GitHub Action workflows.
